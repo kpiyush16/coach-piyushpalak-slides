@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coach Piyush*Palak · Interactive Health Slide Library</title>
+<style>
+@font-face{font-family:Poppins;font-weight:900;src:url(assets/fonts/Poppins-Black.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Poppins;font-weight:700;src:url(assets/fonts/Poppins-Bold.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Poppins;font-weight:600;src:url(assets/fonts/Poppins-SemiBold.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Poppins;font-weight:500;src:url(assets/fonts/Poppins-Medium.ttf) format("truetype");font-display:swap}
+@font-face{font-family:Poppins;font-weight:400;src:url(assets/fonts/Poppins-Regular.ttf) format("truetype");font-display:swap}
+:root{--g:#43B14B;--g2:#2C8A35;--g3:#1E6B26;--o:#FA8F05;--k:#0B0B0B;--w:#fff;--soft:#E9F6EA}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,system-ui,sans-serif;background:linear-gradient(180deg,#fff 0%,var(--soft) 100%);color:var(--k);min-height:100vh}
+header{background:radial-gradient(900px 500px at 85% 0%,#56c35e 0%,transparent 60%),linear-gradient(135deg,var(--g) 0%,var(--g2) 60%,var(--g3) 100%);color:#fff;padding:48px 32px 42px}
+.wrap{max-width:1240px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.14em;font-size:14px;text-transform:uppercase;margin-bottom:14px}
+.brand i{width:10px;height:10px;border-radius:50%;background:var(--o);display:inline-block}
+h1{font-weight:900;font-size:clamp(34px,5vw,56px);text-transform:uppercase;line-height:1.04;letter-spacing:-.01em}
+.sub{margin-top:10px;font-size:18px;opacity:.92;font-weight:500}
+.bar{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:26px}
+.bar input{flex:1;min-width:240px;border:0;border-radius:999px;padding:14px 22px;font-family:inherit;font-size:16px;font-weight:500;box-shadow:0 8px 24px rgba(0,0,0,.14);outline:none}
+.pill{background:var(--k);color:#fff;border-radius:999px;padding:10px 20px;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:8px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--o)}
+main{padding:36px 32px 64px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.card{display:flex;flex-direction:column;gap:10px;background:#fff;border-radius:22px;padding:24px 26px;text-decoration:none;color:inherit;box-shadow:0 10px 28px rgba(0,0,0,.08);border-left:8px solid var(--g);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(0,0,0,.14);border-left-color:var(--o)}
+.num{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--g2)}
+.card h2{font-size:21px;font-weight:900;text-transform:uppercase;line-height:1.18}
+.meta{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;color:#556357}
+.badge{background:var(--soft);color:var(--g3);padding:4px 12px;border-radius:999px;font-weight:700}
+footer{text-align:center;padding:0 32px 42px;color:#556357;font-size:14px;font-weight:500}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><i></i>COACH PIYUSH*PALAK · Transformation Coaches</div>
+    <h1>Health Slide Library</h1>
+    <p class="sub">16 interactive decks · 410 original slides rebuilt in brand style with quizzes, flip cards &amp; speaker notes</p>
+    <div class="bar">
+      <input id="q" type="search" placeholder="Filter decks (e.g. detox, cholesterol, gut, millets, sleep…)">
+      <span class="pill">@coach_piyushpalak</span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="grid" id="grid">
+    <a class="card" href="01-detoxification-process/index.html"><span class="num">Deck 01</span><h2>The Detoxification Process</h2><div class="meta"><span>7-System model · 6 case-study quizzes · self-check</span><span class="badge">28 slides</span></div></a>
+    <a class="card" href="02-ageless-vitality/index.html"><span class="num">Deck 02</span><h2>Ageless Vitality: Keep Organs Young</h2><div class="meta"><span>Telomeres · inflammation · diet &amp; habits</span><span class="badge">15 slides</span></div></a>
+    <a class="card" href="03-cholesterol-trap/index.html"><span class="num">Deck 03</span><h2>The Cholesterol Trap</h2><div class="meta"><span>100 original slides · Pattern A/B · statin guide</span><span class="badge">46 slides</span></div></a>
+    <a class="card" href="04-kitchen-killers/index.html"><span class="num">Deck 04</span><h2>Kitchen Killers</h2><div class="meta"><span>Teflon &amp; PFAS · forever chemicals · pledge</span><span class="badge">42 slides</span></div></a>
+    <a class="card" href="05-digestion-and-enzymes/index.html"><span class="num">Deck 05</span><h2>Digestion &amp; Enzymes</h2><div class="meta"><span>GI tract · catalysis tabs · cofactors</span><span class="badge">39 slides</span></div></a>
+    <a class="card" href="06-reading-nutrition-labels/index.html"><span class="num">Deck 06</span><h2>Reading Nutrition Labels</h2><div class="meta"><span>11 real-product pack vs label checks</span><span class="badge">34 slides</span></div></a>
+    <a class="card" href="07-carbs-friends-or-foe/index.html"><span class="num">Deck 07</span><h2>Carbs — Friend or Foe?</h2><div class="meta"><span>Myths vs facts · 74-food ANDI explorer</span><span class="badge">18 slides</span></div></a>
+    <a class="card" href="08-apple-cider-vinegar/index.html"><span class="num">Deck 08</span><h2>Apple Cider Vinegar</h2><div class="meta"><span>The Mother · SCFAs · GERD &amp; absorption</span><span class="badge">30 slides</span></div></a>
+    <a class="card" href="09-collagen/index.html"><span class="num">Deck 09</span><h2>Collagen Type I, II &amp; III + Biotin &amp; Vit E</h2><div class="meta"><span>Interstitium · formulation · clean quality</span><span class="badge">16 slides</span></div></a>
+    <a class="card" href="10-stubborn-belly-fat/index.html"><span class="num">Deck 10</span><h2>Stubborn Belly Fat Loss</h2><div class="meta"><span>Sugar vs fat mode · TEF · insulin switch</span><span class="badge">17 slides</span></div></a>
+    <a class="card" href="11-skin-and-haircare/index.html"><span class="num">Deck 11</span><h2>Skin &amp; Haircare</h2><div class="meta"><span>Winter triggers · remedies · nutrients</span><span class="badge">15 slides</span></div></a>
+    <a class="card" href="13-oral-health/index.html"><span class="num">Deck 13</span><h2>Oral Health &amp; Holistic Health</h2><div class="meta"><span>Tooth–organ chart · myths · 6 pillars</span><span class="badge">11 slides</span></div></a>
+    <a class="card" href="14-blood-tests/index.html"><span class="num">Deck 14</span><h2>Blood Tests: What &amp; Why?</h2><div class="meta"><span>7 panels · Primary vs Secondary tiers</span><span class="badge">13 slides</span></div></a>
+    <a class="card" href="15-vitamin-d3-k2/index.html"><span class="num">Deck 15</span><h2>Vitamin D3 + K2 + Quercetin + Astaxanthin</h2><div class="meta"><span>Synergy · bioavailability · dosage</span><span class="badge">11 slides</span></div></a>
+    <a class="card" href="16-circadian-rhythm/index.html"><span class="num">Deck 16</span><h2>Circadian Rhythm</h2><div class="meta"><span>24-hour clock · self-check · reset plan</span><span class="badge">9 slides</span></div></a>
+    <a class="card" href="17-millets/index.html"><span class="num">Deck 17</span><h2>All About Millets</h2><div class="meta"><span>Positive, neutral &amp; negative grains</span><span class="badge">7 slides</span></div></a>
+  </div>
+</main>
+<footer>Inside any deck: <b>← / →</b> navigate · <b>O</b> slide overview · <b>N</b> speaker notes · <b>F</b> fullscreen · <b>I</b> original slide overlay (where included)</footer>
+<script>
+const q=document.getElementById('q'),cards=[...document.querySelectorAll('.card')];
+q.addEventListener('input',()=>{const s=q.value.trim().toLowerCase();cards.forEach(c=>c.style.display=c.textContent.toLowerCase().includes(s)?'':'none');});
+</script>
+</body>
+</html>

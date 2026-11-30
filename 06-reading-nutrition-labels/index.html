@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reading Food Labels · Coach Piyush*Palak</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<style>
+/* deck-local helpers */
+.quad{display:grid;grid-template-columns:56px 1fr 1fr;grid-template-rows:1fr 1fr 56px;gap:18px;flex:1;min-height:0}
+.quad .yl{writing-mode:vertical-rl;transform:rotate(180deg);font-weight:800;font-size:22px;letter-spacing:.08em;text-transform:uppercase;text-align:center;align-self:center}
+.quad .xl{font-weight:800;font-size:22px;letter-spacing:.08em;text-transform:uppercase;text-align:center;align-self:center}
+.quad .cell{border-radius:26px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:38px;font-weight:700;line-height:1.25;padding:24px;box-shadow:var(--shadow)}
+.quad .cell.empty{border:4px dashed rgba(0,0,0,.18);color:rgba(0,0,0,.22);box-shadow:none;font-size:80px;font-weight:900}
+.quad .cell.go{background:var(--g);color:#fff}
+.quad .cell.rare{background:#fff;color:var(--g3);border:5px solid var(--g)}
+.quad .cell.mod{background:var(--k);color:#fff}
+.quad .cell.alert{background:var(--o);color:var(--k)}
+.quad .cell small{display:block;font-size:22px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.75;margin-bottom:10px}
+.quad .cell.new{outline:6px solid var(--o);outline-offset:6px}
+.quad .cell.alert.new{outline-color:var(--k)}
+.tiplist{list-style:none;display:flex;flex-direction:column;gap:22px;counter-reset:tp}
+.tiplist li{counter-increment:tp;display:flex;gap:24px;align-items:center;background:#fff;border-radius:22px;padding:22px 30px;box-shadow:0 8px 22px rgba(0,0,0,.1);font-size:34px;font-weight:600}
+.tiplist li::before{content:counter(tp);flex:none;width:64px;height:64px;border-radius:50%;background:var(--g);color:#fff;font-weight:900;font-size:30px;display:grid;place-items:center}
+.tiplist li.new{border:4px solid var(--o)}
+.tiplist li.new::before{background:var(--o);color:var(--k)}
+.tiplist li.ghost{background:transparent;box-shadow:none;border:3px dashed rgba(0,0,0,.15);color:rgba(0,0,0,.2)}
+.tiplist li.ghost::before{background:rgba(0,0,0,.08);color:rgba(0,0,0,.25)}
+.sugcol{display:flex;flex-direction:column;gap:14px}
+.sugcol .hd{background:var(--k);color:#fff;border-radius:18px;padding:18px 20px;text-align:center;font-weight:900;text-transform:uppercase;font-size:28px;line-height:1.15}
+.sugcol .hd b{color:var(--o);display:block;font-size:40px}
+.sugcol ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.sugcol li{background:#fff;border-radius:14px;padding:10px 18px;font-size:27px;font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+.sugcol.ghost .hd{background:transparent;border:4px dashed rgba(0,0,0,.18);color:rgba(0,0,0,.25)}
+.sugcol.ghost .hd b{color:rgba(0,0,0,.25)}
+.sugcol.new .hd{background:var(--o);color:var(--k)}
+.sugcol.new .hd b{color:var(--k)}
+.ing{font-size:26px;line-height:1.6;font-weight:500}
+.ing mark{background:var(--o);color:var(--k);padding:0 .2em;border-radius:6px;font-weight:700}
+.ing .sw{background:var(--k);color:#fff;padding:0 .2em;border-radius:6px}
+.prodimg{height:100%;max-height:640px;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);border:7px solid #fff;background:#fff}
+.prodimg img{display:block;height:100%;width:auto;max-width:100%;object-fit:contain}
+.claims{display:flex;flex-wrap:wrap;gap:12px}
+.claims .pill{font-size:20px}
+.legend{display:flex;gap:22px;flex-wrap:wrap;font-size:22px;font-weight:600;margin-top:14px}
+.legend span{display:inline-flex;align-items:center;gap:10px}
+.legend i{width:26px;height:20px;border-radius:5px;background:var(--o);display:inline-block}
+.legend i.k{background:var(--k)}
+</style>
+</head>
+<body data-deck="Reading Food Labels">
+<div id="viewport"><div id="stage">
+
+<!-- 1 · TITLE (orig slide 1) -->
+<section class="slide green title">
+  <div class="orb"></div>
+  <span class="tag r">Wellness Series · <b>Live Session</b></span>
+  <h1 class="r">Reading Food Labels</h1>
+  <p class="lead r" style="font-size:48px;font-weight:600;margin-top:18px">What's really inside your "healthy" packaged food?</p>
+  <div class="presenters r">
+    <span class="pill">Piyush &amp; Palak</span>
+    <span class="pill w">Transformation Coaches</span>
+  </div>
+  <aside class="notes">Original slide 1 — title "Reading Food Labels". Presenters: Piyush and Palak. (Subtitle line "What's really inside your healthy packaged food?" added as a lead-in to slide 2.)</aside>
+</section>
+
+<!-- 2 · HOW HEALTHY ARE OUR HEALTHY PACKAGED FOOD (orig slide 2) -->
+<section class="slide dark">
+  <span class="tag r">01 · <b>The Question</b></span>
+  <div class="row grow" style="gap:50px;min-height:0;align-items:center">
+    <div class="figure r" style="flex:1.35;height:640px"><img src="img/packaged.jpg" alt="Packaged 'healthy' foods: muesli bars, dried mangoes, cashews, oatmeal cookies, cream crackers, digestives, raisins and almonds"></div>
+    <div class="col r" style="flex:1">
+      <h2 style="font-size:80px;margin:0">How <em>healthy</em> are our healthy packaged food?</h2>
+      <p class="muted" style="font-size:28px">Muesli bars · dried mangoes · cashews · oatmeal raisin cookies · cream crackers · digestives · raisins · almonds</p>
+    </div>
+  </div>
+  <aside class="notes">Original slide 2: "How healthy are our healthy packaged food?" over a photo of packaged foods — Carman's Apricot &amp; Almond Muesli Bars, 7D Dried Mangoes, Camel Natural Cashews, Quaker Oats Oatmeal Cookie Raisins, Hup Seng Special Cream Crackers, McVitie's Digestives, Nature's Wonders Golden Raisins and Almonds.</aside>
+</section>
+
+<!-- 3 · WHAT I THINK VS WHAT IS REAL — empty grid (orig slide 3) -->
+<section class="slide light">
+  <span class="tag r">02 · <b>Perception vs Reality</b></span>
+  <h2 class="r">What I think <em>vs</em> What is real</h2>
+  <div class="quad r">
+    <div class="yl">Actually, it is NOT healthy</div>
+    <div class="cell empty">?</div><div class="cell empty">?</div>
+    <div class="yl">Actually, it is healthy</div>
+    <div class="cell empty">?</div><div class="cell empty">?</div>
+    <div></div><div class="xl">I think it is healthy</div><div class="xl">I think it is NOT healthy</div>
+  </div>
+  <aside class="notes">Original slide 3: "What I think vs What is real" — empty 2×2 grid. Y axis: "Actually, it is not healthy" (top) / "Actually, it is healthy" (bottom; original reads "Actually, it it healthy" — typo). X axis: "I think it is healthy" (left) / "I think it is not healthy" (right). Ask the audience where their snacks fall.</aside>
+</section>
+
+<!-- 4 · quadrant build: Go for it (orig slide 4) -->
+<section class="slide light">
+  <span class="tag r">02 · <b>Perception vs Reality</b></span>
+  <h2 class="r">What I think <em>vs</em> What is real</h2>
+  <div class="quad r">
+    <div class="yl">Actually, it is NOT healthy</div>
+    <div class="cell empty">?</div><div class="cell empty">?</div>
+    <div class="yl">Actually, it is healthy</div>
+    <div class="cell go new"><small>Think healthy · Is healthy</small>Go for it!</div><div class="cell empty">?</div>
+    <div></div><div class="xl">I think it is healthy</div><div class="xl">I think it is NOT healthy</div>
+  </div>
+  <aside class="notes">Original slide 4: same grid; bottom-left (I think it is healthy / actually it is healthy) = "Go for it!"</aside>
+</section>
+
+<!-- 5 · quadrant build: moderation + not many examples (orig slide 5) -->
+<section class="slide light">
+  <span class="tag r">02 · <b>Perception vs Reality</b></span>
+  <h2 class="r">What I think <em>vs</em> What is real</h2>
+  <div class="quad r">
+    <div class="yl">Actually, it is NOT healthy</div>
+    <div class="cell empty">?</div><div class="cell mod new"><small>Think unhealthy · Is unhealthy</small>We know it and consume in moderation!</div>
+    <div class="yl">Actually, it is healthy</div>
+    <div class="cell go"><small>Think healthy · Is healthy</small>Go for it!</div><div class="cell rare new"><small>Think unhealthy · Is healthy</small>Not many examples here!</div>
+    <div></div><div class="xl">I think it is healthy</div><div class="xl">I think it is NOT healthy</div>
+  </div>
+  <aside class="notes">Original slide 5: adds top-right (I think it is not healthy / actually not healthy) = "We know it and consume in moderation!" and bottom-right (I think it is not healthy / actually healthy) = "Not many examples here!"</aside>
+</section>
+
+<!-- 6 · quadrant build: BIG concern (orig slide 6) -->
+<section class="slide light">
+  <span class="tag r">02 · <b>Perception vs Reality</b></span>
+  <h2 class="r">What I think <em>vs</em> What is real</h2>
+  <div class="quad r">
+    <div class="yl">Actually, it is NOT healthy</div>
+    <div class="cell alert new"><small>Think healthy · Is NOT healthy</small>This is a BIG concern!<br>No moderation<br>Focus of this session!</div><div class="cell mod"><small>Think unhealthy · Is unhealthy</small>We know it and consume in moderation!</div>
+    <div class="yl">Actually, it is healthy</div>
+    <div class="cell go"><small>Think healthy · Is healthy</small>Go for it!</div><div class="cell rare"><small>Think unhealthy · Is healthy</small>Not many examples here!</div>
+    <div></div><div class="xl">I think it is healthy</div><div class="xl">I think it is NOT healthy</div>
+  </div>
+  <aside class="notes">Original slide 6: completes the grid — top-left (I think it is healthy / actually it is not healthy) = "This is a BIG concern! No moderation. Focus of this session!" Other cells: Go for it! / We know it and consume in moderation! / Not many examples here!</aside>
+</section>
+
+<!-- 7 · TIPS TO READ INGREDIENT LIST — title (orig slide 7) -->
+<section class="slide green center mid">
+  <span class="tag r" style="align-self:center">03 · <b>The Toolkit</b></span>
+  <h1 class="r zoom" style="font-size:140px;max-width:1500px">Tips to read the <span class="box">ingredient list</span></h1>
+  <div class="figure r" style="width:440px;height:160px;margin-top:50px"><img src="img/biscuits.jpg" alt="Wholemeal biscuits"></div>
+  <aside class="notes">Original slide 7: section title "Tips to read ingredient list" (with a photo of wholemeal biscuits).</aside>
+</section>
+
+<!-- 8 · tips build 1-2 (orig slide 8) -->
+<section class="slide light">
+  <span class="tag r">03 · <b>The Toolkit</b></span>
+  <h2 class="r">Tips to read <em>ingredient list</em></h2>
+  <ul class="tiplist r">
+    <li>First ingredient is the largest ingredient. Last ingredient is the smallest.</li>
+    <li class="new">Very long ingredient list is usually a cause for concern.</li>
+    <li class="ghost">…</li>
+    <li class="ghost">…</li>
+  </ul>
+  <aside class="notes">Original slide 8: Tips to read ingredient list — ✓ First ingredient is the largest ingredient. Last ingredient is the smallest. ✓ Very long ingredient list is usually a cause for concern.</aside>
+</section>
+
+<!-- 9 · tips build 3 (orig slide 9) -->
+<section class="slide light">
+  <span class="tag r">03 · <b>The Toolkit</b></span>
+  <h2 class="r">Tips to read <em>ingredient list</em></h2>
+  <ul class="tiplist r">
+    <li>First ingredient is the largest ingredient. Last ingredient is the smallest.</li>
+    <li>Very long ingredient list is usually a cause for concern.</li>
+    <li class="new">If there's a word you cannot pronounce, it's usually a cause for concern.</li>
+    <li class="ghost">…</li>
+  </ul>
+  <aside class="notes">Original slide 9: adds ✓ If there's a word you cannot pronounce, it's usually a cause for concern.</aside>
+</section>
+
+<!-- 10 · tips build 4 (orig slide 10) -->
+<section class="slide light">
+  <span class="tag r">03 · <b>The Toolkit</b></span>
+  <h2 class="r">Tips to read <em>ingredient list</em></h2>
+  <ul class="tiplist r">
+    <li>First ingredient is the largest ingredient. Last ingredient is the smallest.</li>
+    <li>Very long ingredient list is usually a cause for concern.</li>
+    <li>If there's a word you cannot pronounce, it's usually a cause for concern.</li>
+    <li class="new">Check for <span class="hl">&nbsp;hidden sugars</span>.</li>
+  </ul>
+  <aside class="notes">Original slide 10: all four tips — 1 First ingredient is the largest ingredient, last ingredient is the smallest; 2 Very long ingredient list is usually a cause for concern; 3 If there's a word you cannot pronounce, it's usually a cause for concern; 4 Check for hidden sugars.</aside>
+</section>
+
+<!-- 10b · ENHANCEMENT: QUIZ -->
+<section class="slide green">
+  <span class="tag r">Quiz Time · <b>Tap an answer</b></span>
+  <div class="quiz grow mid r" data-answer="B" style="max-width:1500px">
+    <div class="q" style="color:#fff;font-size:48px">An ingredient list starts with "Refined wheat flour". What does that tell you?</div>
+    <div class="opts">
+      <button class="opt" data-k="A"><b>A</b>It's the smallest ingredient</button>
+      <button class="opt" data-k="B"><b>B</b>It's the largest ingredient in the pack</button>
+      <button class="opt" data-k="C"><b>C</b>It was added only for flavour</button>
+      <button class="opt" data-k="D"><b>D</b>Nothing — the order is random</button>
+    </div>
+    <div class="why"><strong>Correct: B.</strong> The first ingredient is the largest ingredient; the last is the smallest.</div>
+  </div>
+  <aside class="notes">Enhancement (new): quiz built from tip 1 on original slides 8–10.</aside>
+</section>
+
+<!-- 11 · TYPES OF SUGARS build 1 (orig slide 11) -->
+<section class="slide light">
+  <span class="tag r">04 · <b>Hidden Sugars</b></span>
+  <h2 class="r">Types of <em>sugars</em></h2>
+  <div class="grid g4 grow r" style="gap:26px;align-content:start">
+    <div class="sugcol new"><div class="hd">Ending with<b>Sugar</b></div><ul><li>White sugar</li><li>Brown sugar</li><li>Beet sugar</li><li>Invert sugar</li></ul></div>
+    <div class="sugcol ghost"><div class="hd">Ending with<b>?</b></div></div>
+    <div class="sugcol ghost"><div class="hd">Ending with<b>?</b></div></div>
+    <div class="sugcol ghost"><div class="hd">Ending with<b>?</b></div></div>
+  </div>
+  <aside class="notes">Original slide 11: Types of sugars — Ending with SUGARS: White sugar, Brown sugar, Beet sugar, Invert sugar. (Background photo of different sugars kept in img/sugars.jpg.)</aside>
+</section>
+
+<!-- 12 · build 2 (orig slide 12) -->
+<section class="slide light">
+  <span class="tag r">04 · <b>Hidden Sugars</b></span>
+  <h2 class="r">Types of <em>sugars</em></h2>
+  <div class="grid g4 grow r" style="gap:26px;align-content:start">
+    <div class="sugcol"><div class="hd">Ending with<b>Sugar</b></div><ul><li>White sugar</li><li>Brown sugar</li><li>Beet sugar</li><li>Invert sugar</li></ul></div>
+    <div class="sugcol new"><div class="hd">Ending with<b>-ose</b></div><ul><li>Glucose</li><li>Fructose</li><li>Dextrose</li><li>Maltose</li></ul></div>
+    <div class="sugcol ghost"><div class="hd">Ending with<b>?</b></div></div>
+    <div class="sugcol ghost"><div class="hd">Ending with<b>?</b></div></div>
+  </div>
+  <aside class="notes">Original slide 12: adds Ending with (-OSE): Glucose, Fructose, Dextrose, Maltose.</aside>
+</section>
+
+<!-- 13 · build 3 (orig slide 13) -->
+<section class="slide light">
+  <span class="tag r">04 · <b>Hidden Sugars</b></span>
+  <h2 class="r">Types of <em>sugars</em></h2>
+  <div class="grid g4 grow r" style="gap:26px;align-content:start">
+    <div class="sugcol"><div class="hd">Ending with<b>Sugar</b></div><ul><li>White sugar</li><li>Brown sugar</li><li>Beet sugar</li><li>Invert sugar</li></ul></div>
+    <div class="sugcol"><div class="hd">Ending with<b>-ose</b></div><ul><li>Glucose</li><li>Fructose</li><li>Dextrose</li><li>Maltose</li></ul></div>
+    <div class="sugcol new"><div class="hd">Ending with<b>-ol</b></div><ul><li>Maltitol</li><li>Erythritol</li><li>Sorbitol</li><li>Ethyl Maltol</li><li>Mannitol</li><li>Xylitol</li></ul></div>
+    <div class="sugcol ghost"><div class="hd">Ending with<b>?</b></div></div>
+  </div>
+  <aside class="notes">Original slide 13: adds Ending with (-OL): Maltitol, Erythritol, Sorbitol, Ethyl Maltol, Mannitol, Xylitol.</aside>
+</section>
+
+<!-- 14 · build 4 (orig slide 14) -->
+<section class="slide light">
+  <span class="tag r">04 · <b>Hidden Sugars</b></span>
+  <h2 class="r">Types of <em>sugars</em></h2>
+  <div class="grid g4 grow r" style="gap:26px;align-content:start">
+    <div class="sugcol"><div class="hd">Ending with<b>Sugar</b></div><ul><li>White sugar</li><li>Brown sugar</li><li>Beet sugar</li><li>Invert sugar</li></ul></div>
+    <div class="sugcol"><div class="hd">Ending with<b>-ose</b></div><ul><li>Glucose</li><li>Fructose</li><li>Dextrose</li><li>Maltose</li></ul></div>
+    <div class="sugcol"><div class="hd">Ending with<b>-ol</b></div><ul><li>Maltitol</li><li>Erythritol</li><li>Sorbitol</li><li>Ethyl Maltol</li><li>Mannitol</li><li>Xylitol</li></ul></div>
+    <div class="sugcol new"><div class="hd">Ending with<b>-syrup</b></div><ul><li>Golden syrup</li><li>High fructose corn syrup</li><li>Malt syrup</li><li>Molasses</li><li>Oat syrup</li><li>Rice bran syrup</li></ul></div>
+  </div>
+  <aside class="notes">Original slide 14: complete Types of sugars table — Ending with SUGARS: White sugar, Brown sugar, Beet sugar, Invert sugar | Ending with (-OSE): Glucose, Fructose, Dextrose, Maltose | Ending with (-OL): Maltitol, Erythritol, Sorbitol, Ethyl Maltol, Mannitol, Xylitol | Ending with (-SYRUP): Golden syrup, High fructose corn syrup, Malt syrup, Molasses, Oat syrup, Rice bran syrup.</aside>
+</section>
+
+<!-- 14b · ENHANCEMENT: FLIP CARDS sugar detective -->
+<section class="slide dark">
+  <span class="tag r">Sugar Detective · <b>Tap to reveal</b></span>
+  <h2 class="r">Is it a <em>sugar</em>? Check the ending</h2>
+  <div class="grid g4 grow" style="gap:28px;align-content:center">
+    <div class="flip r" style="min-height:300px"><div class="in"><div class="fa center"><h3 style="font-size:44px">Dextrose</h3></div><div class="fb center"><h3>Yes — "-ose"</h3><p>Same family as glucose, fructose &amp; maltose.</p></div></div></div>
+    <div class="flip r" style="min-height:300px"><div class="in"><div class="fa center"><h3 style="font-size:44px">Sorbitol</h3></div><div class="fb center"><h3>Yes — "-ol"</h3><p>Listed with maltitol, erythritol &amp; xylitol.</p></div></div></div>
+    <div class="flip r" style="min-height:300px"><div class="in"><div class="fa center"><h3 style="font-size:44px">Malt syrup</h3></div><div class="fb center"><h3>Yes — "-syrup"</h3><p>Like golden syrup, oat syrup &amp; rice bran syrup.</p></div></div></div>
+    <div class="flip r" style="min-height:300px"><div class="in"><div class="fa center"><h3 style="font-size:44px">Invert sugar</h3></div><div class="fb center"><h3>Yes — "sugar"</h3><p>Alongside white, brown &amp; beet sugar.</p></div></div></div>
+  </div>
+  <p class="r muted" style="font-size:26px;margin-top:24px">Molasses also counts — it sits in the syrup family on the list.</p>
+  <aside class="notes">Enhancement (new): flip cards built only from the Types of sugars table (original slides 11–14).</aside>
+</section>
+
+<!-- 15 · HOW BAD IS SUGAR? (orig slide 15) -->
+<section class="slide light">
+  <span class="tag r">05 · <b>Why It Matters</b></span>
+  <h2 class="r">How bad is <em>sugar</em>?</h2>
+  <div class="row grow" style="gap:40px;min-height:0">
+    <div class="figure contain r" style="flex:1.15"><img src="img/metabolic.jpg" alt="The metabolic syndrome infographic"></div>
+    <div class="col r" style="flex:1">
+      <p class="lead" style="font-size:34px;margin:0"><b>The Metabolic Syndrome</b></p>
+      <div class="grid g3" style="gap:14px">
+        <div class="card center" style="padding:18px"><h3 style="font-size:23px;margin:0">Hypertension</h3></div>
+        <div class="card center" style="padding:18px"><h3 style="font-size:23px;margin:0">Cancer</h3></div>
+        <div class="card center" style="padding:18px"><h3 style="font-size:23px;margin:0">PCOS</h3></div>
+        <div class="card center" style="padding:18px"><h3 style="font-size:23px;margin:0">Heart disease</h3></div>
+        <div class="card center" style="padding:18px"><h3 style="font-size:23px;margin:0">Dementia</h3></div>
+        <div class="card center" style="padding:18px"><h3 style="font-size:23px;margin:0">NAFLD</h3></div>
+        <div class="card center" style="padding:18px"><h3 style="font-size:23px;margin:0">Insulin resistance</h3></div>
+        <div class="card center" style="padding:18px"><h3 style="font-size:23px;margin:0">Lipid problems</h3></div>
+        <div class="card center o" style="padding:18px"><h3 style="font-size:23px;margin:0">Type 2 diabetes</h3></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">Original slide 15: "How bad is sugar?" — infographic "The Metabolic Syndrome" (body with apple-shaped belly) linked to: Hypertension, Cancer, PCOS, Heart disease, Dementia, NAFLD, Insulin resistance, Lipid problems, Type 2 diabete(s).</aside>
+</section>
+
+<!-- 16 · SO HOW HEALTHY (orig slide 16) -->
+<section class="slide green">
+  <div class="row grow" style="gap:60px;align-items:center;min-height:0">
+    <div class="col" style="flex:1.3">
+      <span class="tag r">06 · <b>Label Check</b></span>
+      <h1 class="r" style="font-size:120px">So, how <span class="box">"healthy"</span></h1>
+      <p class="lead r" style="font-size:52px;font-style:italic;color:#fff">are our healthy packaged snacks?</p>
+      <p class="r" style="font-size:28px;color:#fff;opacity:.9">Let's flip the pack over and read the label — product by product.</p>
+    </div>
+    <div class="figure r" style="flex:.8;height:700px"><img src="img/thinking.jpg" alt="Man thinking, hand on chin"></div>
+  </div>
+  <aside class="notes">Original slide 16: "So, how "healthy" are our healthy packaged snacks?" with photo of a man thinking. (Line "Let's flip the pack over…" added as a transition.)</aside>
+</section>
+
+<!-- 17 · PRODUCT 1: THE BAKER'S DOZEN COCONUT OATS COOKIES (orig slides 17–18) -->
+<section class="slide light">
+  <span class="tag r">Label Check 01 · <b>Front vs Back</b></span>
+  <h2 class="r">Coconut Oats Cookies · <em>The Baker's Dozen</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:stretch">
+    <div class="prodimg r" style="flex:0 0 380px;display:flex;align-items:center;justify-content:center"><img src="img/p1-front.jpg" alt="The Baker's Dozen Coconut Oats Cookies front pack"></div>
+    <div class="col r" style="flex:1;gap:18px;min-height:0">
+      <div class="claims">
+        <span class="pill g">Fresh &amp; Crunchy</span>
+        <span class="pill g">Tasty &amp; Healthy!</span>
+        <span class="pill">Honest Dough</span>
+        <span class="pill o">No Preservatives</span>
+      </div>
+      <div class="card" style="padding:26px 30px">
+        <h3 style="font-size:26px;margin-bottom:10px">Ingredients <span style="font-weight:500;font-size:22px;opacity:.65">· Net Qty 150 g</span></h3>
+        <p class="ing"><mark>Refined Wheat Flour (Maida)</mark>, Butter, <mark>Sugar</mark>, Coconut Powder (12%), <b>Oats (9%)</b>, Apple Cider Vinegar, <span class="sw">Raising Agent (INS500(ii))</span>, <span class="sw">Artificial Flavoring Substance (Vanilla)</span></p>
+        <p class="small muted" style="margin-top:12px">Allergen Declaration: Contains Wheat, Oats and Milk.</p>
+      </div>
+      <div class="card k" style="padding:20px 28px">
+        <p style="font-size:25px"><b class="hl">Look closer:</b> Called "Coconut Oats Cookies", yet <b>#1 is Maida</b>, <b>#3 is Sugar</b>, and <b>Oats are only 9%</b>.</p>
+      </div>
+      <div class="legend"><span><i></i>Refined flour / sugar / palm oil</span><span><i class="k"></i>Additives / artificial flavours</span></div>
+    </div>
+  </div>
+  <img class="orig" src="img/p1-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 17–18 (merged front + reveal): The Baker's Dozen Coconut Oats Cookies ("Simple Goodness. Baked Perfect.", "Fresh &amp; Crunchy, Tasty &amp; Healthy!", "*Honest Dough*", "No Preservatives", "Absolutely Other Worldly", "The secret ingredient is always love — Aditi Handa"). Net Quantity: 150 g. Ingredients: Refined Wheat Flour (Maida), Butter, Sugar, Coconut Powder (12%), Oats (9%), Apple Cider Vinegar, Raising Agent (INS500(ii)), Artificial Flavoring Substance (Vanilla). Allergen Declaration: CONTAINS WHEAT, OATS AND MILK. Press I to view cropped original label.</aside>
+</section>
+
+<!-- 18 · PRODUCT 2: 8TY 7VN GOURMET FOX NUTS (orig slides 19–20) -->
+<section class="slide light">
+  <span class="tag r">Label Check 02 · <b>Front vs Back</b></span>
+  <h2 class="r">Gourmet Fox Nuts · <em>8TY 7VN</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:stretch">
+    <div class="prodimg r" style="flex:0 0 360px;display:flex;align-items:center;justify-content:center"><img src="img/p2-front.jpg" alt="8TY 7VN Gourmet Fox Nuts Mild Cream & Onion front pack"></div>
+    <div class="col r" style="flex:1;gap:18px;min-height:0">
+      <div class="claims">
+        <span class="pill g">Healthy Snack</span>
+        <span class="pill">Mild Cream &amp; Onion</span>
+        <span class="pill g">Source of Protein</span>
+        <span class="pill g">Source of Dietary Fibre</span>
+        <span class="pill o">Trans Fat Free</span>
+      </div>
+      <div class="card" style="padding:24px 30px">
+        <h3 style="font-size:26px;margin-bottom:10px">Ingredients <span style="font-weight:500;font-size:22px;opacity:.65">· Proprietary Food 15.0 Ready-to-Eat Savouries</span></h3>
+        <p class="ing" style="font-size:24px">Foxnuts/Makhana, <mark>Refined Palmolein</mark>, Spices &amp; Condiments, Chilli, Onion, Parsley, Iodised Salt, <mark>Sugar</mark>, Milk Solid, <mark>Maltodextrin</mark>, <span class="sw">Hydrolyzed Vegetable Proteins (Peanut)</span>, <span class="sw">Acidity Regulator (INS 296)</span>, <span class="sw">Flavor Enhancer (INS 627)(INS 631)</span>, <span class="sw">Anti caking agent (INS 551)</span> and <span class="sw">Natural and Nature Identical Flavouring Substances</span>.</p>
+        <p class="small muted" style="margin-top:10px">Allergy Advice: Contains Nuts. May contain Cereals and Milk.</p>
+      </div>
+      <div class="card k" style="padding:20px 28px">
+        <p style="font-size:25px"><b class="hl">Look closer:</b> #2 ingredient is <b>Refined Palmolein</b>, plus <b>Sugar</b>, <b>Maltodextrin</b>, and four <b>INS additives</b>.</p>
+      </div>
+    </div>
+  </div>
+  <img class="orig" src="img/p2-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 19–20 (merged front + reveal): 8TY 7VN Gourmet Fox Nuts Mild Cream &amp; Onion ("Healthy Snack", "Source of Protein", "Source of Dietary fibre", "Trans fat free"). Label header: "Allowance of an average adult (2000 kcal)". Allergy Advice: Contains Nuts. May contains Cereals and Milk. Ingredients: Foxnuts/Makhana, Refined Palmolein, Spices &amp; Condiments, Chilli, Onion, Parsley, Iodised Salt, Sugar, Milk Solid, Maltodextrin, Hydrolyzed Vegetable Proteins (Peanut), Acidity Regulator (INS 296), Flavor Enhancer (INS 627)(INS 631), Anti caking agent (INS 551) and Natural and Nature Identical Flavouring Substances. Proprietary Food: 15.0 Ready-to-Eat Savouries.</aside>
+</section>
+
+<!-- 19 · PRODUCT 3: BRITANNIA NUTRI CHOICE 5 GRAIN DIGESTIVE (orig slides 21–22) -->
+<section class="slide light">
+  <span class="tag r">Label Check 03 · <b>Front vs Back</b></span>
+  <h2 class="r">5 Grain Digestive · <em>Nutri Choice</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:stretch">
+    <div class="prodimg r" style="flex:0 0 380px;display:flex;align-items:center;justify-content:center"><img src="img/p3-front.jpg" alt="Britannia Nutri Choice 5 Grain Digestive front pack"></div>
+    <div class="col r" style="flex:1;gap:18px;min-height:0">
+      <div class="claims">
+        <span class="pill g">5 Grain Digestive</span>
+        <span class="pill g">Contains Wholegrain</span>
+        <span class="pill g">High-Fibre</span>
+        <span class="pill">For Digestive Health</span>
+        <span class="pill o">81 kcal / 17 g serve</span>
+      </div>
+      <div class="card" style="padding:24px 30px">
+        <h3 style="font-size:26px;margin-bottom:10px">Ingredients</h3>
+        <p class="ing" style="font-size:24px"><mark>Refined Wheat Flour (Maida) (45%)</mark>, <mark>Sugar</mark>, <mark>Refined Palm Oil</mark>, <b>Cereal Products (14%)</b> (Ragi Flour, Rolled Oats, Corn Flakes &amp; Rice Flour), Wheat Bran (6%), Milk Solids, <span class="sw">Raising Agents [503(ii), 500(ii)]</span>, Iodised Salt, <span class="sw">Emulsifiers [322(i), 472e &amp; 471]</span>, <mark>Honey (0.4%)</mark> and <span class="sw">Nature Identical &amp; Artificial (Vanilla) Flavouring Substances</span>.</p>
+        <p class="small muted" style="margin-top:10px">Numbers in brackets as per International Numbering System. Contains Wheat, Oats, Milk.</p>
+      </div>
+      <div class="card k" style="padding:20px 28px">
+        <p style="font-size:25px"><b class="hl">Look closer:</b> Top 3 are <b>Maida (45%)</b>, <b>Sugar</b> &amp; <b>Refined Palm Oil</b> — all 4 other grains combined are just <b>14%</b>.</p>
+      </div>
+    </div>
+  </div>
+  <img class="orig" src="img/p3-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 21–22 (merged front + reveal): Britannia Nutri Choice 5 Grain Digestive Biscuit ("Contains Wholegrain", "For Digestive Health", "High-Fibre", "Energy 81 kcal 4% Per approx. 17 g serve (Approx. 1 Biscuit)"). Ingredients: REFINED WHEAT FLOUR (MAIDA) (45%), SUGAR, REFINED PALM OIL, CEREAL PRODUCTS (14%) (RAGI FLOUR, ROLLED OATS, CORN FLAKES &amp; RICE FLOUR), WHEAT BRAN (6%), MILK SOLIDS, RAISING AGENTS [503(ii), 500(ii)], IODISED SALT, EMULSIFIERS [322(i), 472e &amp; 471], HONEY (0.4%) AND NATURE IDENTICAL &amp; ARTIFICIAL (VANILLA) FLAVOURING SUBSTANCES. (Numbers in brackets as per International Numbering System). Contains Wheat, Oats, Milk.</aside>
+</section>
+
+<!-- 20 · PRODUCT 4: BRITANNIA NUTRI CHOICE ESSENTIALS RAGI COOKIES (orig slides 23–24) -->
+<section class="slide light">
+  <span class="tag r">Label Check 04 · <b>Front vs Back</b></span>
+  <h2 class="r">Ragi Cookies · <em>Nutri Choice Essentials</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:stretch">
+    <div class="col r" style="flex:0 0 430px;justify-content:center;gap:18px">
+      <div class="figure contain" style="height:320px"><img src="img/p4-front.jpg" alt="Britannia Nutri Choice Essentials Ragi Cookies front pack"></div>
+      <div class="claims">
+        <span class="pill o">0% Sugar Added</span>
+        <span class="pill g">Diabetic Friendly</span>
+        <span class="pill">Complex Carbs</span>
+        <span class="pill g">High Dietary Fibre</span>
+        <span class="pill">78 kcal / 17 g</span>
+      </div>
+    </div>
+    <div class="col r" style="flex:1;gap:18px;min-height:0">
+      <div class="card" style="padding:24px 30px">
+        <h3 style="font-size:26px;margin-bottom:10px">Ingredients</h3>
+        <p class="ing" style="font-size:23px"><b>Ragi Flour (33%)</b>, <mark>Refined Wheat Flour (Maida) (28%)</mark>, <mark>Refined Palm Oil</mark>, <span class="sw">Sweeteners [965(i) &amp; 955]</span>, Inulin, Milk Solids, <mark>Maltodextrin</mark>, Apple Fibre (1.6%), <span class="sw">Raising Agents [503(ii), 500(ii) &amp; 450(i)]</span>, Iodised Salt, Cinnamon Powder (0.5%), <span class="sw">Emulsifiers [322(i), 471 &amp; 472e]</span>, <span class="sw">Stabilizer (412)</span>, <span class="sw">Nature Identical &amp; Artificial (Vanilla) Flavouring Substances</span> and <span class="sw">Dough Conditioner (223)</span>.</p>
+        <p class="small muted" style="margin-top:10px">Numbers in brackets as per International Numbering System. Contains Wheat, Milk, Soya and Sulphite.</p>
+      </div>
+      <div class="card k" style="padding:20px 28px">
+        <p style="font-size:25px"><b class="hl">Look closer:</b> "0% Sugar Added" &amp; "Diabetic Friendly", yet still <b>28% Maida</b>, <b>Refined Palm Oil</b>, <b>Maltodextrin</b> &amp; <b>Sweeteners 965(i)/955</b>.</p>
+      </div>
+    </div>
+  </div>
+  <img class="orig" src="img/p4-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 23–24 (merged front + reveal): Britannia Nutri Choice Essentials Ragi Cookies ("0% Sugar Added", "Diabetic Friendly", "Complex Carbohydrates", "High Dietary Fibre", "Energy 78 kcal 4% Per approx. 17 g serve (Approx. 2 biscuits)"). Ingredients: RAGI FLOUR (33%), REFINED WHEAT FLOUR (MAIDA) (28%), REFINED PALM OIL, SWEETENERS [965(i) &amp; 955], INULIN, MILK SOLIDS, MALTODEXTRIN, APPLE FIBRE (1.6%), RAISING AGENTS [503(ii), 500(ii) &amp; 450(i)], IODISED SALT, CINNAMON POWDER (0.5%), EMULSIFIERS [322(i), 471 &amp; 472e], STABILIZER (412), NATURE IDENTICAL &amp; ARTIFICIAL (VANILLA) FLAVOURING SUBSTANCES AND DOUGH CONDITIONER (223). (Numbers in brackets are as per International Numbering System). CONTAINS WHEAT, MILK, SOYA AND SULPHITE.</aside>
+</section>
+
+<!-- 21 · PRODUCT 5: UNIBIC SUGAR FREE OATMEAL COOKIES (orig slides 25–26) -->
+<section class="slide light">
+  <span class="tag r">Label Check 05 · <b>Front vs Back</b></span>
+  <h2 class="r">Sugar Free Oatmeal Cookies · <em>Unibic</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:center">
+    <div class="col r" style="flex:0 0 460px;gap:18px">
+      <div class="figure contain" style="height:260px"><img src="img/p5-front.jpg" alt="Unibic Sugar Free Oatmeal Cookies front pack"></div>
+      <div class="claims">
+        <span class="pill o">Sugar Free</span>
+        <span class="pill g">Oatmeal Cookies</span>
+      </div>
+      <div class="card o" style="padding:20px 24px">
+        <p style="font-size:23px;font-weight:700">Note on pack: "Polyols may have laxative effects."</p>
+      </div>
+    </div>
+    <div class="col r" style="flex:1;gap:18px">
+      <div class="card" style="padding:26px 30px">
+        <h3 style="font-size:26px;margin-bottom:10px">Ingredients</h3>
+        <p class="ing"><mark>Refined Wheat Flour (Maida)</mark>, <mark>Sweetener (E965 - Maltitol)</mark>, Butter, <mark>Edible Vegetable Oil (Palm)</mark>, <b>Rolled Oats (8%)</b>, <mark>Dextrin</mark>, Desiccated Coconut Powder, <span class="sw">Leavening Agents (E503 ii, E500 ii)</span>, <span class="sw">Emulsifier (E322 from Soya)</span>, Salt.</p>
+        <p class="small muted" style="margin-top:12px">Allergen Advice: Contains Gluten and Soya. Store in a cool, dry place and away from direct sunlight.</p>
+      </div>
+      <div class="card k" style="padding:20px 28px">
+        <p style="font-size:25px"><b class="hl">Look closer:</b> #1 is <b>Maida</b>, #2 is <b>Maltitol (E965 — an "-ol" sugar!)</b>, plus <b>Palm Oil</b> &amp; <b>Dextrin</b> — and <b>Oats are only 8%</b>.</p>
+      </div>
+    </div>
+  </div>
+  <img class="orig" src="img/p5-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 25–26 (merged front + reveal): UNIBIC Oatmeal Cookies Sugar Free. Ingredients (also printed in Arabic on pack): Refined Wheat Flour (Maida), Sweetener (E965 - Maltitol), Butter, Edible Vegetable Oil (Palm), Rolled Oats (8%), Dextrin, Desiccated Coconut Powder, Leavening Agents (E503 ii, E500 ii), Emulsifier (E322 from Soya), Salt. Allergen Advice: Contains Gluten and Soya. Polyols may have laxative effects. Store in a cool, dry place and away from direct sunlight. Once opened, store in an airtight container. Please dispose of this package thoughtfully.</aside>
+</section>
+
+<!-- 22 · PRODUCT 6: MCVITIE'S WHOLEWHEAT MARIE (orig slides 27–28) -->
+<section class="slide light">
+  <span class="tag r">Label Check 06 · <b>Front vs Back</b></span>
+  <h2 class="r">Wholewheat Marie · <em>McVitie's</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:center">
+    <div class="col r" style="flex:0 0 440px;gap:18px">
+      <div class="figure contain" style="height:290px"><img src="img/p6-front.jpg" alt="McVitie's Wholewheat Marie front pack"></div>
+      <div class="claims">
+        <span class="pill g">Wholewheat Marie</span>
+        <span class="pill o">Trans Fat Free</span>
+        <span class="pill">Contains Calcium</span>
+      </div>
+    </div>
+    <div class="col r" style="flex:1;gap:18px">
+      <div class="card" style="padding:24px 30px">
+        <h3 style="font-size:26px;margin-bottom:10px">Biscuit Ingredients</h3>
+        <p class="ing" style="font-size:23px"><mark>Refined Wheat Flour (Maida) (46.8%)</mark>, <b>Wheat Flour (Atta) (17.7%)</b>, <mark>Sugar</mark>, <mark>Edible Vegetable Oil (Palm Oil)</mark>, <mark>Invert Sugar Syrup</mark>, Calcium Carbonate (1%), <mark>Malt Extract</mark>, <span class="sw">Raising Agents [INS 503(ii), INS 500(ii)]</span>, <span class="sw">Emulsifiers (INS 471, INS 322)</span>, Milk Solids, Edible Common Salt, <span class="sw">Dough Conditioner (INS 223)</span>, Vitamins And Minerals Premix (0.02%), <span class="sw">Flour Treatment Agents [Papain {INS 1101(ii)}, Protease {INS 1101(i)}]</span>.</p>
+        <p class="small muted" style="margin-top:10px">Allergen: Wheat, Milk and Soya. May contain traces of nuts.</p>
+      </div>
+      <div class="card k" style="padding:20px 28px">
+        <p style="font-size:25px"><b class="hl">Look closer:</b> "Wholewheat" is only <b>17.7% Atta</b> vs <b>46.8% Maida</b> — plus <b>Sugar</b>, <b>Palm Oil</b> &amp; <b>Invert Sugar Syrup</b>.</p>
+      </div>
+    </div>
+  </div>
+  <img class="orig" src="img/p6-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 27–28 (merged front + reveal): McVitie's Wholewheat Marie ("Trans Fat Free", "Contains Calcium"). BISCUIT INGREDIENTS: Refined Wheat Flour (Maida) (46.8%), Wheat Flour (Atta) (17.7%), Sugar, Edible Vegetable Oil (Palm Oil), Invert Sugar Syrup, Calcium Carbonate (1%), Malt Extract, Raising Agents [INS 503(ii), INS 500(ii)], Emulsifiers (INS 471, INS 322), Milk Solids, Edible Common Salt, Dough Conditioner (INS 223), Vitamins And Minerals Premix (0.02%), Flour Treatment Agents [Papain {INS 1101(ii)}, Protease {INS 1101(i)}]. Allergen: Wheat, Milk and Soya. May contain traces of nuts.</aside>
+</section>
+
+<!-- 22b · ENHANCEMENT: QUIZ (Label Check) -->
+<section class="slide green">
+  <span class="tag r">Quiz Time · <b>Tap an answer</b></span>
+  <div class="quiz grow mid r" data-answer="C" style="max-width:1540px">
+    <div class="q" style="color:#fff;font-size:46px">On the "Wholewheat Marie" pack we just checked, which flour makes up the biggest share?</div>
+    <div class="opts">
+      <button class="opt" data-k="A"><b>A</b>100% Wholewheat Atta</button>
+      <button class="opt" data-k="B"><b>B</b>Ragi Flour (33%)</button>
+      <button class="opt" data-k="C"><b>C</b>Refined Wheat Flour — Maida (46.8%)</button>
+      <button class="opt" data-k="D"><b>D</b>Rolled Oats (17.7%)</button>
+    </div>
+    <div class="why"><strong>Correct: C.</strong> Despite the "Wholewheat" headline, Maida is 46.8% (#1 ingredient) while Wholewheat Atta is only 17.7%.</div>
+  </div>
+  <aside class="notes">Enhancement (new): quiz built from McVitie's Wholewheat Marie label (original slides 27–28).</aside>
+</section>
+
+<!-- 23 · PRODUCT 7: BRITANNIA ATTA BREAD (orig slides 29–30) -->
+<section class="slide light">
+  <span class="tag r">Label Check 07 · <b>Front vs Back</b></span>
+  <h2 class="r">Atta Bread · <em>Britannia</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:stretch">
+    <div class="prodimg r" style="flex:0 0 310px;display:flex;align-items:center;justify-content:center"><img src="img/p7-front.jpg" alt="Britannia Atta Bread front pack"></div>
+    <div class="col r" style="flex:1;gap:18px;min-height:0">
+      <div class="claims">
+        <span class="pill g">Atta Bread</span>
+        <span class="pill g">Goodness of Wheat</span>
+        <span class="pill o">Enriched with Vitamins</span>
+      </div>
+      <div class="card" style="padding:24px 30px">
+        <h3 style="font-size:26px;margin-bottom:10px">Ingredients</h3>
+        <p class="ing" style="font-size:24px"><b>Wheat Flour (Atta) (38%)</b>, <mark>Refined Wheat Flour (Maida)</mark>, Yeast, <mark>Sugar</mark>, Vital Gluten, Iodised Salt, <mark>Refined Palmolein</mark>, <span class="sw">Preservative (282)</span>, <span class="sw">Emulsifier (472e)</span>, <span class="sw">Improver [1100(i)]</span>, <span class="sw">Acidity Regulator (260)</span>, Vitamins* and <span class="sw">Flour Treatment Agent (510)</span>. <span class="sw">Contains Permitted Natural Food Colour (150a)</span>.</p>
+        <p class="small muted" style="margin-top:10px">Numbers in brackets as per International Numbering System. Contains Wheat Gluten.</p>
+      </div>
+      <div class="card k" style="padding:20px 28px">
+        <p style="font-size:25px"><b class="hl">Look closer:</b> Only <b>38% Atta</b> — #2 is <b>Maida</b>, plus <b>Sugar</b>, <b>Refined Palmolein</b>, <b>Colour (150a)</b> &amp; five <b>INS additives</b>.</p>
+      </div>
+    </div>
+  </div>
+  <img class="orig" src="img/p7-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 29–30 (merged front + reveal): Britannia ATTA Bread ("Delightful 100 Years", "Goodness of Wheat", "Enriched with Vitamins"). Ingredients: WHEAT FLOUR (ATTA) (38%), REFINED WHEAT FLOUR (MAIDA), YEAST, SUGAR, VITAL GLUTEN, IODISED SALT, REFINED PALMOLEIN, PRESERVATIVE (282), EMULSIFIER (472e), IMPROVER [1100(i)], ACIDITY REGULATOR (260), VITAMINS* AND FLOUR TREATMENT AGENT (510). CONTAINS PERMITTED NATURAL FOOD COLOUR (150a). (Numbers in Brackets as per International Numbering System). CONTAINS WHEAT GLUTEN.</aside>
+</section>
+
+<!-- 24 · PRODUCT 8: CADBURY BOURNVITA (orig slides 31–32) -->
+<section class="slide light">
+  <span class="tag r">Label Check 08 · <b>Front vs Back</b></span>
+  <h2 class="r">BournVita · <em>Cadbury</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:stretch">
+    <div class="prodimg r" style="flex:0 0 380px;display:flex;align-items:center;justify-content:center"><img src="img/p8-front.jpg" alt="Cadbury BournVita front pack"></div>
+    <div class="col r" style="flex:1;gap:18px;min-height:0">
+      <div class="claims">
+        <span class="pill g">Immune System</span>
+        <span class="pill g">Strong Bones</span>
+        <span class="pill g">Strong Muscles</span>
+        <span class="pill g">Active Brain</span>
+        <span class="pill o">Inner Strength Formula</span>
+      </div>
+      <div class="card" style="padding:24px 30px">
+        <h3 style="font-size:26px;margin-bottom:10px">Ingredients <span style="font-weight:500;font-size:22px;opacity:.65">· Proprietary Food · Cereal Based Beverage Mix (500 g)</span></h3>
+        <p class="ing" style="font-size:24px">Cereal Extract 57%* (Barley, Wheat), <mark>Sugar</mark>, Cocoa Solids, <span class="sw">Colour (150c)</span>, <mark>Liquid Glucose</mark>, Wheat Gluten, <mark>Maltodextrin</mark>, <span class="sw">Emulsifiers (322, 471)</span>, Edible Rennet Casein, Milk Solids, Vitamins, Minerals, <span class="sw">Raising Agent (500(ii))</span>, Iodised Salt, <span class="sw">Flavours (Natural, Nature Identical and Artificial (Vanilla) Flavouring Substances)</span>.</p>
+        <p class="small muted" style="margin-top:10px">Allergen Information: Contains Wheat, Milk, Barley, Sulphites, Soy. Mkt. By: Mondelez India Foods Private Limited.</p>
+      </div>
+      <div class="card k" style="padding:20px 28px">
+        <p style="font-size:25px"><b class="hl">Look closer:</b> Three sugars stacked — <b>Sugar (#2)</b>, <b>Liquid Glucose ("-ose")</b> &amp; <b>Maltodextrin</b>, plus <b>Colour (150c)</b>.</p>
+      </div>
+    </div>
+  </div>
+  <img class="orig" src="img/p8-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 31–32 (merged front + reveal): Cadbury BournVita ("Tayyari Jeet Ki", "Cereal Based Beverage Mix", "Inner Strength Formula with nutrients that support: Immune System, Strong Bones, Strong Muscles, Active Brain", 500 g, Per 20 g Serve: Calories 77 / 4% of RDA). PROPRIETARY FOOD — CEREAL BASED BEVERAGE MIX (6.7 Precooked or Processed Cereal Products). INGREDIENTS: Cereal Extract 57%* (Barley, Wheat), Sugar, Cocoa Solids, Colour (150c), Liquid Glucose, Wheat Gluten, Maltodextrin, Emulsifiers (322, 471), Edible Rennet Casein, Milk Solids, Vitamins, Minerals, Raising Agent (500(ii)), Iodised Salt, Flavours (Natural, Nature Identical and Artificial (Vanilla) Flavouring Substances). Allergen Information: Contains Wheat, Milk, Barley, Sulphites, Soy. Mkt. By: Mondelez India Foods Private Limited.</aside>
+</section>
+
+<!-- 25 · PRODUCT 9: HORLICKS DIABETES PLUS (orig slides 33–34) -->
+<section class="slide light">
+  <span class="tag r">Label Check 09 · <b>Front vs Back</b></span>
+  <h2 class="r">Diabetes Plus · <em>Horlicks</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:stretch">
+    <div class="prodimg r" style="flex:0 0 400px;display:flex;align-items:center;justify-content:center"><img src="img/p9-front.jpg" alt="Horlicks Diabetes Plus Vanilla Flavour front pack"></div>
+    <div class="col r" style="flex:1;gap:16px;min-height:0">
+      <div class="claims">
+        <span class="pill g">Helps Manage Blood Sugar</span>
+        <span class="pill o">Zero Added Sugar</span>
+        <span class="pill g">Clinically Proven Low GI</span>
+        <span class="pill">Weight Management</span>
+        <span class="pill">Reduce Cholesterol</span>
+      </div>
+      <div class="card" style="padding:22px 28px">
+        <h3 style="font-size:25px;margin-bottom:8px">Ingredients <span style="font-weight:500;font-size:21px;opacity:.65">· Vanilla Flavour · Food for Special Dietary Use</span></h3>
+        <p class="ing" style="font-size:23px">Milk Solids, Dietary Fibre (26%) [<mark>Wheat Dextrin (18%)</mark>, <mark>Corn Dextrin (8%)</mark>], <mark>Maltodextrin</mark>, Minerals, <span class="sw">Nature Identical Flavoring Substances</span>, Soy Protein Isolate, Medium Chain Triglycerides (MCT) Oil, Vitamins, <span class="sw">Artificial Sweetener (INS 950 — Acesulfame potassium)</span>.</p>
+        <p class="small muted" style="margin-top:8px">Label notes: Contains naturally occurring sugars · Not recommended for children · Contains artificial sweetener &amp; for calorie conscious.</p>
+      </div>
+      <div class="card k" style="padding:18px 26px">
+        <p style="font-size:24px"><b class="hl">Look closer:</b> "Zero Added Sugar", yet packed with <b>Dextrin (26%)</b>, <b>Maltodextrin</b> &amp; <b>Artificial Sweetener (INS 950)</b>.</p>
+      </div>
+      <p class="cite" style="padding-top:2px">Check with your coach / doctor before starting any supplement or special dietary formula.</p>
+    </div>
+  </div>
+  <img class="orig" src="img/p9-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 33–34 (merged front + reveal): Horlicks Diabetes PLUS (Vanilla Flavour, "Helps Manage Blood Sugar~1", "For Men &amp; Women", "Vital Nutrients to help: Weight Management, Reduce Cholesterol, Zero Added Sugar", "Clinically Proven Low GI", "Dual Blend High Fibre — Nutriose Fibersol", "Food for Special Dietary Use — Food for helping manage blood glucose"). Ingredients: Milk Solids, Dietary Fibre (26%) [Wheat Dextrin (18%), Corn Dextrin (8%)], Maltodextrin, Minerals, Nature Identical Flavoring Substances, Soy Protein Isolate, Medium Chain Triglycerides (MCT) Oil, Vitamins, Artificial Sweetener (INS 950). Label boxes: CONTAINS ADDED FLAVOUR (NATURE-IDENTICAL FLAVOURING SUBSTANCES); Contains Dietary Fibre (Dextrin–Wheat &amp; Corn); CONTAINS NATURALLY OCCURING SUGARS; This contains Acesulfame potassium. Not recommended for Children. No sugar added in the product; HORLICKS DIABETES PLUS — CONTAINS ARTIFICIAL SWEETENER AND FOR CALORIE CONSCIOUS.</aside>
+</section>
+
+<!-- 26 · PRODUCT 10: THREPTIN JUNIOR DISKETTES (orig slides 35–36) -->
+<section class="slide light">
+  <span class="tag r">Label Check 10 · <b>Front vs Back</b></span>
+  <h2 class="r">Threptin Junior · <em>Diskettes</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:center">
+    <div class="col r" style="flex:0 0 430px;gap:18px">
+      <div class="figure contain" style="height:330px"><img src="img/p10-front.jpg" alt="Threptin Junior Diskettes tin"></div>
+      <div class="claims">
+        <span class="pill g">High-Calorie Protein Supplement</span>
+        <span class="pill">The Meal Between Meals</span>
+        <span class="pill o">With B-Vitamins · No Trans Fat</span>
+      </div>
+    </div>
+    <div class="col r" style="flex:1;gap:16px">
+      <div class="card" style="padding:24px 30px">
+        <h3 style="font-size:26px;margin-bottom:10px">Ingredients</h3>
+        <p class="ing" style="font-size:24px"><mark>Sucrose</mark>, Casein, Precooked Rice Flour, <mark>Edible Vegetable Fat</mark>, <mark>Malt Extract</mark>, Bengal Gram, Wheat fibre, Whey Protein Concentrate, Soluble fibre (FOS), <span class="sw">Raising Agent [500(ii)]</span>, Minerals, <span class="sw">Natural Colour (150 c)</span>, Brahmi Extract, Shankhpushpi Extract, <span class="sw">Emulsifier (322)</span>, Vitamins and <span class="sw">Antioxidant (304)</span>.</p>
+        <p class="small muted" style="margin-top:10px">Contains permitted natural colour and added artificial flavouring substances (Kesar-Pista).</p>
+      </div>
+      <div class="card k" style="padding:20px 28px">
+        <p style="font-size:25px"><b class="hl">Look closer:</b> Sold as a "Protein Supplement", yet <b>#1 ingredient is Sucrose ("-ose" sugar)</b> — plus <b>Malt Extract</b> &amp; <b>Artificial Kesar-Pista flavour</b>.</p>
+      </div>
+      <p class="cite" style="padding-top:2px">Check with your coach / doctor before starting any supplement.</p>
+    </div>
+  </div>
+  <img class="orig" src="img/p10-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 35–36 (merged front + reveal): Threptin Junior Diskettes ("The Meal Between Meals", "Delicious High-Calorie Protein Supplement", "With B-Vitamins | No Trans Fat"). INGREDIENTS: Sucrose, Casein, Precooked Rice Flour, Edible Vegetable Fat, Malt Extract, Bengal Gram, Wheat fibre, Whey Protein Concentrate, Soluble fibre (FOS), Raising Agent [500(ii)], Minerals, Natural Colour (150 c), Brahmi Extract, Shankhpushpi Extract, Emulsifier (322), Vitamins and Antioxidant (304). CONTAINS PERMITTED NATURAL COLOUR AND ADDED ARTIFICIAL FLAVOURING SUBSTANCES (KESAR-PISTA).</aside>
+</section>
+
+<!-- 27 · PRODUCT 11: MAGGI RICH TOMATO KETCHUP (orig slides 37–38) -->
+<section class="slide light">
+  <span class="tag r">Label Check 11 · <b>Front vs Back</b></span>
+  <h2 class="r">Rich Tomato Ketchup · <em>Maggi</em></h2>
+  <div class="row grow" style="gap:36px;min-height:0;align-items:stretch">
+    <div class="prodimg r" style="flex:0 0 260px;display:flex;align-items:center;justify-content:center"><img src="img/p11-front.jpg" alt="Maggi Rich Tomato Ketchup bottle"></div>
+    <div class="col r" style="flex:1;gap:18px;justify-content:center">
+      <div class="claims">
+        <span class="pill g">Rich Tomato Ketchup</span>
+        <span class="pill o">1 Tbsp = 11 kcal (1%)</span>
+      </div>
+      <div class="card" style="padding:26px 32px">
+        <h3 style="font-size:26px;margin-bottom:10px">Ingredients</h3>
+        <p class="ing" style="font-size:27px">Water, <mark>Sugar</mark>, <b>Tomato paste (23.7%)</b>, Iodised salt, <span class="sw">Acidity Regulator (260)</span>, <span class="sw">Thickeners (1422 &amp; 415)</span>, Dehydrated onion, Dried garlic, <span class="sw">Preservative (211)</span> and Mixed spices.</p>
+        <p class="small muted" style="margin-top:12px">May contain Milk &amp; Nut.</p>
+      </div>
+      <div class="card k" style="padding:22px 28px">
+        <p style="font-size:26px"><b class="hl">Look closer:</b> "Rich Tomato" is only <b>23.7% (#3)</b> — behind <b>Water (#1)</b> and <b>Sugar (#2)</b>, plus <b>Thickeners (1422, 415)</b> &amp; <b>Preservative (211)</b>.</p>
+      </div>
+    </div>
+  </div>
+  <img class="orig" src="img/p11-label.jpg" alt="Original label photo">
+  <aside class="notes">Original slides 37–38 (merged front + reveal): Maggi Rich Tomato Ketchup (1 Tbsp = Energy 11 kcal / 1%). Ingredients: Water, Sugar, Tomato paste (23.7%), Iodised salt, Acidity Regulator (260), Thickeners (1422 &amp; 415), Dehydrated onion, Dried garlic, Preservative (211) and Mixed spices. May contains Milk &amp; Nut.</aside>
+</section>
+
+<!-- 27b · ENHANCEMENT: QUIZ (Hidden Sugar Spotter) -->
+<section class="slide dark">
+  <span class="tag r">Quiz Time · <b>Tap an answer</b></span>
+  <div class="quiz grow mid r" data-answer="A" style="max-width:1540px">
+    <div class="q" style="color:#fff;font-size:46px">Which product listed <span class="hl">Sucrose</span> (an "-ose" sugar) as its very FIRST ingredient?</div>
+    <div class="opts">
+      <button class="opt" data-k="A"><b>A</b>Threptin Junior Diskettes ("Protein Supplement")</button>
+      <button class="opt" data-k="B"><b>B</b>Britannia Atta Bread</button>
+      <button class="opt" data-k="C"><b>C</b>8TY 7VN Gourmet Fox Nuts</button>
+      <button class="opt" data-k="D"><b>D</b>Maggi Rich Tomato Ketchup</button>
+    </div>
+    <div class="why"><strong>Correct: A.</strong> Even though Threptin Junior is marketed as a protein supplement, Sucrose is #1 on its ingredient list!</div>
+  </div>
+  <aside class="notes">Enhancement (new): quiz built from Threptin Junior Diskettes (original slides 35–36) and the "-ose" sugar rule (slides 11–14).</aside>
+</section>
+
+<!-- 28 · THE BIG TAKEAWAY (orig slide 39) -->
+<section class="slide dark center mid">
+  <span class="tag r" style="align-self:center">07 · <b>The Golden Rule</b></span>
+  <p class="lead r" style="font-size:50px;font-style:italic;color:rgba(255,255,255,.85);margin-bottom:28px">The most important thing to know about food labels is</p>
+  <h1 class="r zoom" style="font-size:122px;max-width:1520px">that we should <span class="box">avoid food</span> that has labels!</h1>
+  <aside class="notes">Original slide 39: "the most important thing to know about food labels is / that we should avoid food that has labels!"</aside>
+</section>
+
+<!-- 28b · ENHANCEMENT: RECAP & SELF-CHECK -->
+<section class="slide light">
+  <span class="tag r">Session Recap · <b>Your 5-Second Label Checklist</b></span>
+  <h2 class="r">Before it goes in your <em>cart</em></h2>
+  <div class="row grow" style="gap:44px;align-items:center;min-height:0">
+    <div class="check col r" data-out="#chk-score" data-msg="#chk-msg" style="flex:1.45;gap:16px">
+      <label><input type="checkbox">Check the #1 ingredient — it's the largest ingredient in the pack</label>
+      <label><input type="checkbox">Watch out for very long ingredient lists &amp; INS numbers</label>
+      <label><input type="checkbox">Pause on words you can't pronounce</label>
+      <label><input type="checkbox">Scan for hidden sugars: <b>-sugar, -ose, -ol, -syrup</b></label>
+      <label><input type="checkbox">Choose whole foods without labels whenever you can</label>
+    </div>
+    <div class="card k center col r" style="flex:.75;padding:44px 36px;gap:14px">
+      <span class="pill o">Label-Smart Score</span>
+      <div class="score"><span id="chk-score">0</span> / 5</div>
+      <p id="chk-msg" style="font-size:24px;color:rgba(255,255,255,.85)" data-levels='[[0,"Tap each habit you will use on your next grocery run."],[3,"Strong start — you will catch most front-of-pack traps!"],[5,"Label Ninja! Whole foods first, smart reading always."]]'>Tap each habit you will use on your next grocery run.</p>
+    </div>
+  </div>
+  <aside class="notes">Enhancement (new): interactive recap checklist combining tips from original slides 8–14 and the golden rule on slide 39.</aside>
+</section>
+
+<!-- 29 · THANK YOU (orig slide 40) -->
+<section class="slide green title end center mid no-handle">
+  <div class="orb"></div>
+  <span class="tag r" style="align-self:center">Coach Piyush*Palak · <b>Wellness Series</b></span>
+  <h1 class="r zoom">Thank You!</h1>
+  <p class="lead r" style="font-size:40px;color:#fff;margin-top:16px">Read the back, not the front — and choose real food first.</p>
+  <div class="presenters r" style="justify-content:center">
+    <span class="pill">@coach_piyushpalak</span>
+    <span class="pill w">Piyush &amp; Palak · Transformation Coaches</span>
+  </div>
+  <aside class="notes">Original slide 40: "THANK YOU!" (man in suit holding a sign). Rebuilt as the Coach Piyush*Palak green Thank You closing slide with no-handle.</aside>
+</section>
+
+</div></div>
+<script src="../assets/deck.js"></script>
+</body>
+</html>

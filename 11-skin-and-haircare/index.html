@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skin and Haircare · Coach Piyush*Palak</title>
+<link rel="stylesheet" href="../assets/brand.css">
+<style>
+  .mini-card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+  .mini-card img{width:100%;height:175px;object-fit:contain;background:#fff;display:block}
+  .mini-card .cap{padding:14px 18px;text-align:center;font-weight:700;font-size:23px;line-height:1.2}
+  .nut-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .nut-card{padding:24px 26px}
+  .nut-card h3{font-size:27px;margin-bottom:8px;color:var(--g3)}
+  .nut-card p{font-size:22px;line-height:1.35}
+  .recipe-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .recipe-list li{font-size:23px;line-height:1.35;padding-left:24px;position:relative}
+  .recipe-list li::before{content:"•";position:absolute;left:0;color:var(--o);font-weight:900}
+  .num-list{list-style:none;display:flex;flex-direction:column;gap:10px;counter-reset:nl}
+  .num-list li{font-size:22px;line-height:1.35;padding-left:38px;position:relative;counter-increment:nl}
+  .num-list li::before{content:counter(nl);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--o);color:var(--k);font-weight:900;font-size:17px;display:grid;place-items:center}
+</style>
+</head>
+<body data-deck="Skin and Haircare">
+<div id="viewport"><div id="stage">
+
+<!-- 1 · TITLE (Enhancement) -->
+<section class="slide green title">
+  <div class="orb"></div>
+  <span class="tag r">Wellness Series · <b>Live Session</b></span>
+  <h1 class="r">Skin &amp; Haircare</h1>
+  <p class="lead r" style="font-size:48px;font-weight:600;margin-top:18px">Protecting Your Skin &amp; Hair — Inside and Out</p>
+  <div class="presenters r">
+    <span class="pill">Piyush &amp; Palak</span>
+    <span class="pill w">Transformation Coaches · WQ Community</span>
+  </div>
+  <aside class="notes">Enhancement (new): Brand title slide added for deck opening (the original deck started directly with "Why are we talking about protecting Skin and Hair?").</aside>
+</section>
+
+<!-- 2 · WHY PROTECT SKIN? (orig slide 1) -->
+<section class="slide light">
+  <span class="tag r">01 · <b>Why It Matters</b></span>
+  <h2 class="r">Why Protect <em>Skin</em> &amp; Hair?</h2>
+  <p class="lead r" style="font-size:32px;margin-bottom:28px">Four essential roles your skin performs every day:</p>
+  <div class="grid g4 grow" style="gap:28px;min-height:0">
+    <div class="card r" style="padding:0;overflow:hidden;display:flex;flex-direction:column">
+      <img src="img/protection.jpg" alt="Protection against microbes" style="width:100%;height:300px;object-fit:contain;background:#fff">
+      <div style="padding:24px;text-align:center"><h3 style="margin:0;font-size:30px">Protection</h3></div>
+    </div>
+    <div class="card r" style="padding:0;overflow:hidden;display:flex;flex-direction:column">
+      <img src="img/sensation.jpg" alt="Cold and hot sensation" style="width:100%;height:300px;object-fit:contain;background:#fff">
+      <div style="padding:24px;text-align:center"><h3 style="margin:0;font-size:30px">Sensation</h3></div>
+    </div>
+    <div class="card r" style="padding:0;overflow:hidden;display:flex;flex-direction:column">
+      <img src="img/thermoreg.jpg" alt="The process of homeostasis and thermoregulation" style="width:100%;height:300px;object-fit:contain;background:#fff">
+      <div style="padding:24px;text-align:center"><h3 style="margin:0;font-size:30px">Thermoregulation</h3></div>
+    </div>
+    <div class="card r" style="padding:0;overflow:hidden;display:flex;flex-direction:column">
+      <img src="img/lipid.jpg" alt="Skin layers: Epidermis, Derma, Fat, Lipids" style="width:100%;height:300px;object-fit:contain;background:#fff">
+      <div style="padding:24px;text-align:center"><h3 style="margin:0;font-size:28px">Lipid &amp; Water Storage</h3></div>
+    </div>
+  </div>
+  <aside class="notes">Original slide 1: "Why are we talking about protecting Skin and Hair?" — 4 visuals &amp; labels: Protection (hand shielding against microbes), Sensation (Cold / Hot diagram), Thermoregulation (The Process of Homeostasis diagram), Lipid and Water Storage (skin cross-section: Epidermis, Derma, Fat, Lipids).</aside>
+</section>
+
+<!-- 3 · WHY PROTECT HAIR? (orig slide 2) -->
+<section class="slide dark">
+  <span class="tag r">01 · <b>Why It Matters</b></span>
+  <h2 class="r">And Why Protect Your <em>Hair</em>?</h2>
+  <p class="lead r" style="font-size:30px;margin-bottom:26px">Alongside skin's 4 roles (protection, sensation, thermoregulation, lipid &amp; water storage), hair adds 3 more:</p>
+  <div class="grid g3 grow" style="gap:34px;min-height:0">
+    <div class="card r" style="padding:0;overflow:hidden;display:flex;flex-direction:column">
+      <img src="img/scalp.jpg" alt="Scalp and hair parting" style="width:100%;height:310px;object-fit:cover">
+      <div style="padding:26px;text-align:center"><h3 style="margin:0;font-size:30px">Insulates &amp; Shields the Scalp</h3></div>
+    </div>
+    <div class="card r" style="padding:0;overflow:hidden;display:flex;flex-direction:column">
+      <img src="img/moisture.jpg" alt="Woman with healthy hair" style="width:100%;height:310px;object-fit:cover">
+      <div style="padding:26px;text-align:center"><h3 style="margin:0;font-size:30px">Preserves Moisture Balance</h3></div>
+    </div>
+    <div class="card r" style="padding:0;overflow:hidden;display:flex;flex-direction:column">
+      <img src="img/esteem.jpg" alt="Confident smiling man giving thumbs up" style="width:100%;height:310px;object-fit:cover">
+      <div style="padding:26px;text-align:center"><h3 style="margin:0;font-size:30px">Enhances Appearance &amp; Self-Esteem</h3></div>
+    </div>
+  </div>
+  <aside class="notes">Original slide 2: "Why are we talking about protecting Skin and Hair?" — adds the 3 hair roles beneath the 4 skin roles: Insulates &amp; Shields the Scalp, Preserves Moisture Balance, Enhances Appearance &amp; Self-Esteem.</aside>
+</section>
+
+<!-- 4 · WINTER CHALLENGES (orig slide 3) -->
+<section class="slide light">
+  <span class="tag r">02 · <b>Seasonal Stress</b></span>
+  <h2 class="r" style="font-size:66px;margin-bottom:24px">Why Skin &amp; Hair Care Gets <em>Challenging in Winters</em></h2>
+  <div class="grid g4 grow" style="gap:22px;min-height:0">
+    <div class="card mini-card r"><img src="img/low-humidity.jpg" alt="Low humidity: drier air allows moisture to evaporate"><div class="cap">Low Humidity</div></div>
+    <div class="card mini-card r"><img src="img/heating.jpg" alt="Indoor room heater"><div class="cap">Indoor Heating</div></div>
+    <div class="card mini-card r"><img src="img/hot-shower.jpg" alt="Steaming hot shower"><div class="cap">Hot Showers &amp; Baths</div></div>
+    <div class="card mini-card r"><img src="img/circulation.jpg" alt="Dry chapped hands from poor circulation"><div class="cap">Poor Circulation</div></div>
+    <div class="card mini-card r"><img src="img/friction.jpg" alt="Scratching itchy skin under winter sweater"><div class="cap">Friction from Winter Clothing</div></div>
+    <div class="card mini-card r"><img src="img/dehydration.jpg" alt="Dehydration holding water bottle"><div class="cap">Dehydration</div></div>
+    <div class="card mini-card r"><img src="img/harsh-products.jpg" alt="Many cosmetic and personal care bottles"><div class="cap">Frequent Use of Harsh Products</div></div>
+    <div class="card mini-card r"><img src="img/oil-gland.jpg" alt="Sebaceous gland diagram"><div class="cap">Reduced Oil Production</div></div>
+  </div>
+  <aside class="notes">Original slide 3: "Why can Skin and Hair care become challenging in winters?" — 8 items with visuals: 1. Low Humidity ("Drier air allows moisture to evaporate, which cools the body"), 2. Indoor Heating, 3. Hot Showers and Baths, 4. Poor Circulation, 5. Friction from Winter Clothing, 6. Dehydration, 7. Frequent Use of Harsh Products, 8. Reduced Oil Production (Sebaceous gland diagram).</aside>
+</section>
+
+<!-- 4b · ENHANCEMENT: SELF-CHECK -->
+<section class="slide dark">
+  <span class="tag r">Quick Self-Check · <b>Interactive</b></span>
+  <h2 class="r">Which Winter Triggers Affect <em>You</em>?</h2>
+  <div class="row grow" style="gap:44px">
+    <div class="check grow r" data-out="#sh-score" data-msg="#sh-msg" style="grid-template-columns:1fr 1fr;align-content:start">
+      <label><input type="checkbox">Low humidity / dry air</label>
+      <label><input type="checkbox">Using indoor room heaters</label>
+      <label><input type="checkbox">Taking very hot showers or baths</label>
+      <label><input type="checkbox">Cold hands/feet (poor circulation)</label>
+      <label><input type="checkbox">Itchy friction from winter clothing</label>
+      <label><input type="checkbox">Drinking less water (dehydration)</label>
+      <label><input type="checkbox">Frequent use of harsh products</label>
+      <label><input type="checkbox">Dry skin/scalp (reduced oil production)</label>
+    </div>
+    <div class="card g r center col" style="width:430px;justify-content:center">
+      <p class="small" style="letter-spacing:.12em;text-transform:uppercase;color:#fff">Your triggers</p>
+      <div class="score" style="color:#fff"><span id="sh-score">0</span>/8</div>
+      <p id="sh-msg" style="font-size:24px;color:#fff" data-levels='[[0,"Tap every winter trigger that applies to you."],[1,"A couple of triggers — simple routine tweaks will help."],[4,"Several triggers active — combine external &amp; internal tips ahead."],[6,"High winter load — prioritize hydration, lukewarm showers &amp; gentle care."]]'></p>
+    </div>
+  </div>
+  <aside class="notes">Enhancement (new): interactive self-check built strictly from the 8 winter challenges on original slide 3.</aside>
+</section>
+
+<!-- 5 · TIPS TO PREVENT DAMAGE (EXTERNAL FACTORS) (orig slide 4) -->
+<section class="slide light">
+  <span class="tag r">03 · <b>External Care</b></span>
+  <h2 class="r">Tips to Prevent Damage <em>(External)</em></h2>
+  <ul class="ticks r" style="gap:16px;margin-bottom:28px">
+    <li style="font-size:29px">Limit the use of hot water during showers.</li>
+    <li style="font-size:29px">Wear breathable layers of cotton clothing to prevent your skin from becoming too hot or too cold.</li>
+    <li style="font-size:29px">You should have a night cleaning routine.</li>
+    <li style="font-size:29px">Apply suitable face and hair masks, and use hair oil to combat dryness.</li>
+  </ul>
+  <div class="grid g4 grow" style="gap:26px;min-height:0">
+    <div class="figure r" style="height:260px"><img src="img/tip-shower.jpg" alt="Showering with lukewarm water"></div>
+    <div class="figure contain r" style="height:260px"><img src="img/tip-layers.jpg" alt="Base layer, middle layer, outer layer clothing"></div>
+    <div class="figure r" style="height:260px"><img src="img/tip-night.jpg" alt="Night skin care routine for glowing skin"></div>
+    <div class="figure r" style="height:260px"><img src="img/tip-mask.jpg" alt="Applying soothing face mask"></div>
+  </div>
+  <aside class="notes">Original slide 4: "Tips to Prevent Damage (external factors)" — 4 bullets: Limit the use of hot water during showers; Wear breathable layers of cotton clothing to prevent your skin from becoming too hot or too cold; You should have a night cleaning routine; Apply suitable face and hair masks, and use hair oil to combat dryness. 4 photos below (shower, base/middle/outer layer, night skin care routine, face mask).</aside>
+</section>
+
+<!-- 6 · RICE FLOUR YOGURT HONEY FACE MASK (orig slide 5) -->
+<section class="slide green">
+  <span class="tag r">04 · <b>DIY Face Mask</b></span>
+  <h2 class="r">Rice Flour, Yogurt &amp; <em>Honey</em> Face Mask</h2>
+  <div class="row grow" style="gap:38px;min-height:0;align-items:stretch">
+    <div class="card r col" style="flex:1.15;justify-content:center;gap:20px">
+      <div>
+        <span class="pill o" style="margin-bottom:14px">Ingredients</span>
+        <div class="row" style="gap:16px;flex-wrap:wrap">
+          <span class="pill g">1 tsp water</span>
+          <span class="pill g">1 tsp rice flour</span>
+          <span class="pill g">2 tsp plain yogurt</span>
+          <span class="pill g">1 tsp honey</span>
+        </div>
+      </div>
+      <div>
+        <span class="pill" style="margin-bottom:14px">Recipe</span>
+        <ol class="num-list">
+          <li style="font-size:25px">Mix <strong>1 tsp of water</strong> and <strong>1 tsp rice flour</strong>.</li>
+          <li style="font-size:25px">After the water and rice flour have settled for <strong>2–3 minutes</strong>, mix <strong>2 tsp plain yogurt</strong> and <strong>1 tsp honey</strong> in it.</li>
+          <li style="font-size:25px">Apply a thin layer of the mask to your face and let it sit for <strong>10 minutes</strong>.</li>
+          <li style="font-size:25px">Rinse with <strong>warm water</strong>.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="col r" style="flex:0.85;gap:20px">
+      <div class="figure" style="flex:1"><img src="img/mask-honey.jpg" alt="Honey"></div>
+      <div class="row" style="flex:1;gap:20px">
+        <div class="figure grow"><img src="img/mask-yogurt.jpg" alt="Plain yogurt"></div>
+        <div class="figure grow"><img src="img/mask-rice.jpg" alt="Rice flour"></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">Original slide 5: "Rice Flour Yogurt Honey Face Mask" — Recipe: Mix 1 tsp of water and 1 tsp rice flour. After the water and rice flour have settled for two or three minutes, mix 2 tsp plain yogurt and 1 tsp honey in it. Apply a thin layer of the mask to your face and let it sit for 10 minutes. Then rinse with warm water. Photos: honey, plain yogurt, rice flour.</aside>
+</section>
+
+<!-- 7 · GREEN TEA DANDRUFF & FRIZZ REMEDY MASK (orig slide 6) -->
+<section class="slide light">
+  <span class="tag r">05 · <b>DIY Hair Mask</b></span>
+  <h2 class="r" style="font-size:66px;margin-bottom:24px">Green Tea <em>Dandruff &amp; Frizz</em> Remedy Mask</h2>
+  <div class="row grow" style="gap:30px;min-height:0">
+    <div class="card edge r col" style="flex:0.95;gap:18px">
+      <div>
+        <h3 style="font-size:28px;color:var(--g3)">Ingredients For Mask</h3>
+        <ul class="recipe-list">
+          <li><strong>1 Cup</strong> green tea leaves or liquid green tea</li>
+          <li><strong>3 tsp</strong> white vinegar</li>
+          <li><strong>½ tsp</strong> coconut oil</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:28px;color:var(--g3)">Method For Mask</h3>
+        <ul class="recipe-list">
+          <li>Crush the used green tea leaves or use 1 cup of liquid green tea.</li>
+          <li>In a bowl, mix the green tea with 3 teaspoons of white vinegar and ½ teaspoon of coconut oil.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card edge o-edge r col" style="flex:1.15;gap:16px">
+      <div>
+        <h3 style="font-size:28px">Application of Mask</h3>
+        <ul class="recipe-list">
+          <li>Apply the green tea, vinegar, and coconut oil mixture to your hair, focusing on the scalp and areas prone to dandruff and frizz.</li>
+          <li>Massage the mixture into your scalp gently to ensure even distribution.</li>
+          <li>Leave the mask-in-oil on your hair for <strong>30 minutes</strong> before shampooing.</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:28px">Shampoo</h3>
+        <ul class="recipe-list">
+          <li>After 30 minutes, shampoo your hair thoroughly to remove the mask-in-oil.</li>
+        </ul>
+      </div>
+      <div class="row" style="gap:20px;align-items:center;margin-top:auto">
+        <p style="font-size:22px;font-weight:700;color:var(--g3);flex:1">*Repeat this treatment whenever you plan to wash your hair, avoiding oiling on the same day.</p>
+        <div class="figure" style="width:170px;height:125px;flex:none"><img src="img/greentea-mask.jpg" alt="Green tea leaves and paste"></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">Original slide 6: "Green Tea Dandruff and Frizz Remedy Mask for Hair" — Ingredients: 1 Cup green tea leaves or liquid green tea, 3 tsp white vinegar, ½ tsp coconut oil. Method: Crush the used green tea leaves or use 1 cup of liquid green tea; in a bowl, mix the green tea with 3 teaspoons of white vinegar and ½ teaspoon of coconut oil. Application: Apply the green tea, vinegar, and coconut oil mixture to your hair, focusing on the scalp and areas prone to dandruff and frizz; Massage gently to ensure even distribution; Leave the mask-in-oil on your hair for 30 minutes before shampooing. Shampoo: After 30 minutes, shampoo your hair thoroughly to remove the mask-in-oil. Note: *Repeat this treatment whenever you plan to wash your hair, avoiding oiling on the same day.</aside>
+</section>
+
+<!-- 7b · ENHANCEMENT: QUIZ -->
+<section class="slide dark">
+  <span class="tag r">Quiz Time · <b>Tap an answer</b></span>
+  <div class="quiz grow mid r" data-answer="B" style="max-width:1520px">
+    <div class="q" style="color:#fff;font-size:44px">In the Green Tea Dandruff &amp; Frizz Remedy Mask, how long should you leave it on before shampooing — and what should you avoid on the same day?</div>
+    <div class="opts">
+      <button class="opt" data-k="A"><b>A</b>10 minutes · avoid warm water</button>
+      <button class="opt" data-k="B"><b>B</b>30 minutes · avoid oiling on the same day</button>
+      <button class="opt" data-k="C"><b>C</b>60 minutes · avoid cotton clothing</button>
+      <button class="opt" data-k="D"><b>D</b>Overnight · avoid shampoo</button>
+    </div>
+    <div class="why"><strong>Correct: B.</strong> Leave the green tea, white vinegar, and coconut oil mask on for 30 minutes before shampooing thoroughly, and avoid oiling on the same day.</div>
+  </div>
+  <aside class="notes">Enhancement (new): recap quiz built strictly from original slide 6 (Green Tea Dandruff and Frizz Remedy Mask).</aside>
+</section>
+
+<!-- 8 · TIPS TO PREVENT DAMAGE (INTERNAL FACTORS) (orig slide 7) -->
+<section class="slide light">
+  <span class="tag r">06 · <b>Internal Care</b></span>
+  <h2 class="r">Tips to Prevent Damage <em>(Internal)</em></h2>
+  <div class="grid g3 grow" style="gap:28px;align-content:center">
+    <div class="card edge r"><span class="ico">🧬</span><h3>Protein-Rich Diet</h3><p>Increase <strong>protein rich diet</strong>, it benefits skin and hair both.</p></div>
+    <div class="card edge r"><span class="ico">❤️</span><h3>Stay Active</h3><p><strong>Stay active</strong> to improve the blood circulation.</p></div>
+    <div class="card edge o-edge r"><span class="ico">🩺</span><h3>Underlying Conditions</h3><p><strong>Address any underlying conditions</strong> like PCOD, Thyroid, anemia etc.</p></div>
+    <div class="card edge r"><span class="ico">💧</span><h3>Stay Hydrated</h3><p><strong>Stay hydrated</strong> by drinking plenty of water.</p></div>
+    <div class="card edge r"><span class="ico">🍵</span><h3>Add Herbal Teas</h3><p><strong>Add herbal teas</strong> like chamomile or green tea, which are rich in antioxidants.</p></div>
+    <div class="card edge o-edge r"><span class="ico">🍎</span><h3>Nutritional Deficiencies</h3><p><strong>Address nutritional deficiencies.</strong></p></div>
+  </div>
+  <aside class="notes">Original slide 7: "Tips to Prevent Damage (internal factors)" — 6 items: 1. Increase protein rich diet, it benefits skin and hair both. 2. Stay active to improve the blood circulation. 3. Address any underlying conditions like PCOD, Thyroid, anemia etc. 4. Stay hydrated by drinking plenty of water. 5. Add herbal teas like chamomile or green tea, which are rich in antioxidants. 6. Address nutritional deficiencies.</aside>
+</section>
+
+<!-- 9a · WHICH NUTRIENTS WILL HELP? VISUAL CHART (orig slide 8a) -->
+<section class="slide dark">
+  <span class="tag r">07 · <b>Key Nutrients</b></span>
+  <h2 class="r" style="margin-bottom:20px">Which <em>Nutrients</em> Will Help?</h2>
+  <div class="figure contain r grow" style="min-height:0;max-height:590px"><img src="img/nutrients-table.jpg" alt="Visual chart of 7 nutrients and food sources: Omega-3 Fatty Acids, Vitamin C, Vitamin E, Biotin (Vitamin B7), Vitamin D, Vitamin A, Iron"></div>
+  <p class="cite r" style="color:#fff">Check with your coach / doctor before starting any supplement.</p>
+  <aside class="notes">Original slide 8 (part 1 — visual chart): "Which nutrients will help?" — 7-column photo table: Omega-3 Fatty Acids, Vitamin C, Vitamin E, Biotin (Vitamin B7), Vitamin D, Vitamin A, Iron.</aside>
+</section>
+
+<!-- 9b · WHICH NUTRIENTS WILL HELP? FOOD SOURCES (orig slide 8b) -->
+<section class="slide light">
+  <span class="tag r">07 · <b>Nutrient Food Sources</b></span>
+  <h2 class="r" style="font-size:66px;margin-bottom:24px">7 Nutrients for <em>Skin &amp; Hair</em></h2>
+  <div class="nut-grid grow" style="align-content:start">
+    <div class="card nut-card edge r"><h3>Omega-3 Fatty Acids</h3><p>Flaxseeds, chia seeds, walnuts</p></div>
+    <div class="card nut-card edge r"><h3>Vitamin C</h3><p>Oranges, bell peppers, kiwi, strawberries</p></div>
+    <div class="card nut-card edge r"><h3>Vitamin E</h3><p>Nuts, sunflower seeds, spinach</p></div>
+    <div class="card nut-card edge o-edge r"><h3>Biotin (Vitamin B7)</h3><p>Eggs, bananas, sweet potatoes, almonds</p></div>
+    <div class="card nut-card edge r"><h3>Vitamin D</h3><p>Salmon, egg yolk, mushrooms, sunlight</p></div>
+    <div class="card nut-card edge r"><h3>Vitamin A</h3><p>Carrots, eggs, leafy greens</p></div>
+    <div class="card nut-card edge r"><h3>Iron</h3><p>Spinach, chickpeas, green leafy vegetables</p></div>
+    <div class="card nut-card k r" style="display:flex;flex-direction:column;justify-content:center"><h3 style="color:var(--o)">Tip</h3><p style="color:#fff">Press <strong>I</strong> to toggle the original photo grid, or check with your coach before supplementing.</p></div>
+  </div>
+  <img class="orig" src="img/nutrients-table.jpg" alt="Original nutrients table">
+  <aside class="notes">Original slide 8 (part 2 — structured text cards): The original slide showed only food photos under each nutrient column. Food names here (flaxseeds, chia seeds, walnuts; oranges, bell peppers, kiwi, strawberries; nuts, sunflower seeds, spinach; eggs, bananas, sweet potatoes, almonds; salmon, egg yolk, mushrooms, sunlight; carrots, eggs, leafy greens; spinach, chickpeas, green leafy vegetables) were added as captions — please confirm.</aside>
+</section>
+
+<!-- 10 · BIOTIN DRINK FOR HAIR (orig slide 9) -->
+<section class="slide dark">
+  <span class="tag r">08 · <b>Nutrition Recipe</b></span>
+  <h2 class="r" style="font-size:66px;margin-bottom:24px"><em>Biotin Drink</em> for Hair</h2>
+  <div class="row grow" style="gap:26px;min-height:0;align-items:stretch">
+    <div class="card r col" style="flex:0.95;gap:14px;padding:26px 28px">
+      <div>
+        <h3 style="font-size:25px;color:var(--g3);margin-bottom:8px">Ingredients To Soak Overnight</h3>
+        <ul class="recipe-list">
+          <li>Almond – 5</li>
+          <li>Cashews – 10</li>
+          <li>Pumpkin seeds – 1 tspn</li>
+          <li>Sunflower seeds – 1 tspn</li>
+          <li>Chia seeds – 1 tspn</li>
+          <li>Black raisin – 10</li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:25px;color:var(--g3);margin-bottom:8px">Other Ingredients</h3>
+        <ul class="recipe-list">
+          <li>Dates – 2</li>
+          <li>Cinnamon powder – ¼ tsp.</li>
+          <li>Banana (Frozen for 4–5 hours) – 1</li>
+          <li>Coconut Milk (Optional) – ½ Cup</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card r col" style="flex:1.15;gap:12px;padding:26px 28px">
+      <h3 style="font-size:26px;color:var(--g3);margin-bottom:6px">Method</h3>
+      <ol class="num-list">
+        <li>Take a mixer grinder.</li>
+        <li>First add the overnight soaked ingredients.</li>
+        <li>Slice the frozen banana into small pieces and add them as well.</li>
+        <li>Now add ½ cup water or coconut milk.</li>
+        <li>Grind all the ingredients.</li>
+        <li>Add some water or coconut milk to adjust the consistency if it is too thick.</li>
+        <li>Add cinnamon powder and blend it well.</li>
+      </ol>
+    </div>
+    <div class="col r" style="flex:0.75;gap:20px">
+      <div class="figure" style="height:260px"><img src="img/biotin-drink.jpg" alt="Biotin smoothie in a glass topped with seeds"></div>
+      <div class="card g grow" style="padding:24px 26px">
+        <h3 style="font-size:26px;color:#fff;margin-bottom:10px">To Serve</h3>
+        <ol class="num-list">
+          <li style="color:#fff">Take a glass.</li>
+          <li style="color:#fff">Transfer the smoothie into it.</li>
+          <li style="color:#fff">Top it with some seeds or grated almonds.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">Original slide 9: "Biotin Drink for Hair" — Ingredients To Soak Overnight: Almond - 5, Cashews - 10, Pumpkin seeds - 1tspn, Sunflower seeds - 1tspn, Chia seeds - 1tspn, Black raisin = 10. Other ingredients: Dates - 2, Cinnamon powder - 1/4 tsp., Banana (Frozen for 4-5 hours) - 1, Coconut Milk (Optional) - 1/2 Cup. Method: 1. Take a mixer grinder 2. First add the overnight soaked ingredients 3. Slice the frozen banana into small pieces and add them as well. 4. Now add 1/2 cup water or coconut milk 5. Grind all the ingredients 6. Add some water or coconut milk to adjust the consistency if it is too thick. 7. Add cinnamon powder (spelled "cinammon" on original) and blend it well. To Serve: 1. Take a glass 2. Transfer the smoothie into it. 3. Top it with some seeds or grated almonds.</aside>
+</section>
+
+<!-- 10b · ENHANCEMENT: RECAP -->
+<section class="slide light">
+  <span class="tag r">Recap · <b>Your Skin &amp; Haircare Plan</b></span>
+  <h2 class="r">Care From the <em>Outside</em> &amp; <em>Inside</em></h2>
+  <div class="steps grow" style="align-items:start">
+    <div class="card r"><h3>Know the triggers</h3><p>Winter dryness, heaters, hot showers, harsh products &amp; dehydration.</p></div>
+    <div class="card r"><h3>Protect externally</h3><p>Lukewarm showers, breathable cotton layers, night cleansing &amp; gentle DIY masks.</p></div>
+    <div class="card r"><h3>Nourish internally</h3><p>Protein-rich food, movement, water, herbal teas &amp; addressing root causes.</p></div>
+    <div class="card r"><h3>Fill nutrient gaps</h3><p>Omega-3, Vitamins C, E, D, A, Biotin &amp; Iron — plus the Biotin Drink.</p></div>
+  </div>
+  <aside class="notes">Enhancement (new): 4-step recap summarizing the entire Skin and Haircare deck.</aside>
+</section>
+
+<!-- 11 · THANK YOU (Enhancement) -->
+<section class="slide green center mid end no-handle">
+  <h1 class="r zoom">Thank You</h1>
+  <p class="lead r" style="color:#fff;margin-top:24px">Coach Piyush &amp; Palak · Transformation Coaches</p>
+  <span class="pill r" style="margin-top:40px;font-size:30px;padding:16px 34px">@coach_piyushpalak</span>
+  <aside class="notes">Enhancement (new): Brand closing Thank-You slide.</aside>
+</section>
+
+</div></div>
+<script src="../assets/deck.js"></script>
+</body>
+</html>
